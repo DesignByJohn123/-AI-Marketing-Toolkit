@@ -1,0 +1,55 @@
+/* === GENERAL === */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { line-height: 1.6; color: #111827; background-color: #E5E7EB; }
+
+/* === NAVIGATION === */
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 2rem; background-color: #111827; color: #fff;
+}
+nav h1 { color: #2563EB; }
+nav ul { display: flex; gap: 1rem; list-style: none; }
+nav a { color: #E5E7EB; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #2563EB; }
+
+/* === HERO === */
+.hero {
+    display: flex; align-items: center; justify-content: center; flex-direction: column;
+    height: 80vh; text-align: center; background-color: #2563EB; color: #E5E7EB; padding: 0 1rem;
+}
+.hero h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.25rem; margin-bottom: 2rem; }
+.btn-primary {
+    background-color: #111827; color: #E5E7EB; padding: 1rem 2rem; text-decoration: none;
+    border-radius: 10px; font-weight: bold; transition: 0.3s;
+}
+.btn-primary:hover { background-color: #1F2937; }
+
+/* === SECTIONS === */
+section { padding: 4rem 2rem; }
+.features-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 2rem; margin-top: 2rem;
+}
+.feature {
+    background-color: #E5E7EB; padding: 2rem; border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.feature h3 { color: #2563EB; }
+
+/* === SIGNUP FORM === */
+.signup-page { max-width: 600px; margin: 2rem auto; background-color: #1F2937; padding: 2rem; border-radius: 15px; color: #E5E7EB; }
+.signup-page h2 { text-align: center; margin-bottom: 1.5rem; }
+.signup-page label { display: block; margin-top: 1rem; font-weight: bold; }
+.signup-page input { width: 100%; padding: 0.75rem; margin-top: 0.25rem; border-radius: 10px; border: none; }
+.signup-page button { margin-top: 1.5rem; width: 100%; padding: 1rem; background-color: #2563EB; color: #E5E7EB; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; }
+.signup-page button:hover { background-color: #111827; }
+
+/* === FOOTER === */
+footer { text-align: center; padding: 2rem; background-color: #111827; color: #E5E7EB; margin-top: 2rem; }
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    nav ul { flex-direction: column; gap: 0.5rem; }
+    .hero h2 { font-size: 2rem; }
+    .hero p { font-size: 1rem; }
+}
